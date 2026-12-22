@@ -1,5 +1,5 @@
 export const meta = [
-  { label: 'Location', value: 'Bengaluru, India' },
+  { label: 'Based in', value: 'Bengaluru, India' },
   { label: 'Experience', value: '4.5+ years' },
   { label: 'Role', value: 'Backend, Gen AI, A bit of Frontend' },
 ];

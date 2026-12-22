@@ -7,6 +7,7 @@ import SeriesChapter from './pages/SeriesChapter';
 import Contact from './pages/Contact';
 import { appShell } from './utils/styles';
 import About from './pages/About';
+import Experience from './pages/Experience';
 
 function App() {
   return (
@@ -20,7 +21,7 @@ function App() {
           <Route path="/blogs/:seriesSlug" element={<SeriesChapter />} />
           <Route path="/blogs/:seriesSlug/:chapterSlug" element={<SeriesChapter />} />
           <Route path="/contact" element={<Contact />} />
-          {/* <Route path="/about" element={<About />} /> */}
+          <Route path="/experience" element={<Experience />} />
         </Routes>
       </main>
     </div>

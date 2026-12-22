@@ -5,6 +5,16 @@ import { ThemeProvider } from './context/ThemeContext'
 import './index.css'
 import App from './App.jsx'
 
+const redirectPath = new URLSearchParams(window.location.search).get('redirect');
+
+if (
+  redirectPath
+  && redirectPath.startsWith('/')
+  && !redirectPath.startsWith('//')
+) {
+  window.history.replaceState(null, '', redirectPath);
+}
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>

@@ -15,9 +15,9 @@ function Navbar() {
 
   const navLinks = [
     { to: '/', label: 'Home' },
-    { to: '/blogs', label: 'Blogs' },
-    { to: '/contact', label: 'Contact' },
+    // { to: '/blogs', label: 'Blogs' },
      { to: '/experience', label: 'Experience' },
+     { to: '/contact', label: 'Contact' },
     // { to: '/about', label: 'About' },
   ];
 

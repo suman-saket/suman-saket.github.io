@@ -90,7 +90,11 @@ function Home() {
               className={`min-h-52 border p-5 ${subtleBorder}`}
             >
               <h3 className="font-serif text-xl font-normal">{category}</h3>
-              <p className={`mt-3 text-sm leading-relaxed ${mutedText}`}>{skills}</p>
+              <ul className={`mt-3 space-y-1 text-sm ${mutedText}`}>
+                {skills.map((skill) => (
+                  <li key={skill}>- {skill}</li>
+                ))}
+              </ul>
             </article>
           ))}
         </div>

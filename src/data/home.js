@@ -5,21 +5,27 @@ export const meta = [
 ];
 
 export const skillGroups = [
-  {
-    category: 'Languages & Frameworks',
-    skills: 'JavaScript, TypeScript, Python, Express.js, NestJs, FastAPI, React, Next.js',
+    {
+    category: 'Backend',
+    skills: [
+      'Scalable REST APIs',
+      'Caching',
+      'Authentication & Authorization',
+      'Event-driven architecture',
+      'Api Security',
+      'Monolith & MicorServices',
+    ],
+  },
+   {
+    category: 'FrontEnd',
+    skills: ['State management architecture', 'Server-side rendering','Rendering performance and Core Web Vitals'],
   },
   {
-    category: 'Databases',
-    skills: 'MongoDB, PostgreSQL',
-  },
-  {
-    category: 'Backend - Systems & scale',
-    skills:
-      'Event-driven architecture, message queues (Kafka), Docker, Caching,Rate limiting,REST API design,Grpc',
+    category: 'Infrastructure',
+    skills: ['Infrastructure as code', 'Observalbility', 'CI/CD'],
   },
   {
     category: 'AI & ML engineering',
-    skills: 'LLM APIs, RAG basics (learning/building), integrating AI into backend services',
+    skills: ['LLM APIs', 'RAG basics', 'AI integration'],
   },
 ];

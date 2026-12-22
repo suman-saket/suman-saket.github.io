@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+   Site theme — monochrome. Dark mode uses near-black with white ink.
+*/
+@theme {
+  --color-surface: #ffffff;
+  --color-surface-raised: #f5f5f5;
+  --color-ink: #111111;
+  --color-ink-muted: #737373;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-ink font-serif antialiased transition-colors duration-300;
+  }
+
+  .dark {
+    --color-surface: #111111;
+    --color-surface-raised: #1f1f1f;
+    --color-ink: #ffffff;
+    --color-ink-muted: #a3a3a3;
+  }
+
+  /* Blog prose — inherit warm ink instead of default cool gray */
+  .prose {
+    --tw-prose-body: var(--color-ink);
+    --tw-prose-headings: var(--color-ink);
+    --tw-prose-lead: var(--color-ink-muted);
+    --tw-prose-links: var(--color-ink);
+    --tw-prose-bold: var(--color-ink);
+    --tw-prose-counters: var(--color-ink-muted);
+    --tw-prose-bullets: var(--color-ink-muted);
+    --tw-prose-hr: color-mix(in srgb, var(--color-ink) 22%, transparent);
+    --tw-prose-quotes: var(--color-ink);
+    --tw-prose-quote-borders: color-mix(in srgb, var(--color-ink) 28%, transparent);
+    --tw-prose-captions: var(--color-ink-muted);
+    --tw-prose-code: var(--color-ink);
+    --tw-prose-pre-code: var(--color-ink);
+    --tw-prose-pre-bg: var(--color-surface-raised);
+    --tw-prose-th-borders: color-mix(in srgb, var(--color-ink) 28%, transparent);
+    --tw-prose-td-borders: color-mix(in srgb, var(--color-ink) 18%, transparent);
+  }
+}
